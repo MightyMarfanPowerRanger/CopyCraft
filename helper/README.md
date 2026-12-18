@@ -34,11 +34,11 @@ miniunet: ≤ 125 px from the frame border (the net's receptive field with the
 `spike/src/bin/f16check.rs` runs the same frame through f32 and f16 weights:
 
 ```
-shot model (4ch):   max abs diff 5.23/255, f16 89 ms vs f32 103 ms
-miniunet (3ch):     max abs diff 1.30/255, f16 89 ms vs f32  95 ms
+greenscreen demo (4ch): max abs diff 2.30/255, f16 101 ms vs f32 117 ms
+miniunet (3ch):          max abs diff 1.30/255, f16 89 ms vs f32  95 ms
 ```
 
-5.2/255 on the shot model fails the render-identical bar and the speedup is
+2.3/255 on the demo model fails the render-identical bar and the speedup is
 ~13 % (no SIMD f16 in candle's CPU backend on this hardware). f32 is the ship
 configuration; re-run `f16check` to revisit after hardware/library changes.
 

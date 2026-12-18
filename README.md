@@ -15,6 +15,19 @@ CopyCraft is a clean-up effect for [EffectCraft](https://github.com/storytold/ef
 
 This is the CopyCat idea: the model is not generally smart. It is trained to repeat your fix on your shot. That narrowness is the whole point — and why it can train in minutes instead of hours.
 
+## The demo
+
+A green-screen presenter clip, keyed by hand on 12 frames, then applied to the
+rest by a CopyCraft model. Left to right: an untouched frame, the model's
+output over a checkerboard, the artist's fix it learned from.
+
+![demo before/after](training/demo/before-after.png)
+
+The training pairs and the trained model for this demo are in the repo:
+`training/demo/` and `models/greenscreen_demo.safetensors`. Point the effect's
+Model File at the model and run it on any green-screen footage to see what it
+does — or follow the training steps below to make your own.
+
 ## Download
 
 First time on GitHub? The **Releases** link lives on the right-hand side of this page. It lists finished, ready-to-download versions of the program — that is all you need.

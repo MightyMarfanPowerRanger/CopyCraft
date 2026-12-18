@@ -28,6 +28,7 @@ models/*.json
 training/*/checkpoint.pt
 training/*/loss.csv
 training/*/loss.png
+training/runs/
 
 # Release binaries live on GitHub releases, not in git
 dist/

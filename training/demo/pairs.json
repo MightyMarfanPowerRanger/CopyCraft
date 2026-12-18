@@ -1,0 +1,57 @@
+{
+  "pairs": [
+    {
+      "input": "input/frame_0000.png",
+      "target": "target/frame_0000.png"
+    },
+    {
+      "input": "input/frame_0001.png",
+      "target": "target/frame_0001.png"
+    },
+    {
+      "input": "input/frame_0002.png",
+      "target": "target/frame_0002.png"
+    },
+    {
+      "input": "input/frame_0003.png",
+      "target": "target/frame_0003.png"
+    },
+    {
+      "input": "input/frame_0004.png",
+      "target": "target/frame_0004.png"
+    },
+    {
+      "input": "input/frame_0005.png",
+      "target": "target/frame_0005.png"
+    },
+    {
+      "input": "input/frame_0006.png",
+      "target": "target/frame_0006.png"
+    },
+    {
+      "input": "input/frame_0007.png",
+      "target": "target/frame_0007.png"
+    },
+    {
+      "input": "input/frame_0008.png",
+      "target": "target/frame_0008.png"
+    },
+    {
+      "input": "input/frame_0009.png",
+      "target": "target/frame_0009.png"
+    },
+    {
+      "input": "input/frame_0010.png",
+      "target": "target/frame_0010.png"
+    },
+    {
+      "input": "input/frame_0011.png",
+      "target": "target/frame_0011.png"
+    }
+  ],
+  "size": [
+    1080,
+    1920
+  ],
+  "count": 12
+}

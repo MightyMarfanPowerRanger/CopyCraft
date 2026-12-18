@@ -1,0 +1,14 @@
+{
+  "arch": "miniunet",
+  "in": 3,
+  "out": 4,
+  "crop": 256,
+  "steps": 10000,
+  "final_loss": 0.0017333957366645336,
+  "size": [
+    1920,
+    1080
+  ],
+  "source": 12,
+  "safetensors": "model.safetensors"
+}
