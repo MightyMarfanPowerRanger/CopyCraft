@@ -63,7 +63,7 @@ def main():
             check(h.get("op") == "hello", f"reply 1 not hello: {h}")
             check(h.get("version") == 1, f"hello version != 1: {h}")
             check(h.get("name") == "CopyCraft", f"hello name wrong: {h}")
-            check(h.get("helper_version") == "0.1.0", f"helper_version wrong: {h}")
+            check(h.get("helper_version") == "0.2.0", f"helper_version wrong: {h}")
 
         if len(replies) > 1:
             d = replies[1]
