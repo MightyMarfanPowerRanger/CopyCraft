@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Rust
+helper/target/
+spike/target/
+
+# Debug artifacts (M0 stage dumps)
+spike/stage_*.bin
+
+# Stale M0 synthetic dataset output (pipeline_smoke regenerates its own)
+training/data/
+
+# Local environments
+.venv/
+
+# Local working data (never published)
+training/real/
+
+# Trained models: shot-specific ones stay local; only the demo ships
+models/*.safetensors
+models/*.json
+!models/greenscreen_demo.safetensors
+!models/greenscreen_demo_config.json
+
+# Training artifacts
+training/*/checkpoint.pt
+training/*/loss.csv
+training/*/loss.png
+
+# Release binaries live on GitHub releases, not in git
+dist/
+
+# Session handoff notes (local only — contains client names and runbooks)
+HANDOFF.md
+
+# OS
+.DS_Store

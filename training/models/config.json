@@ -1,0 +1,8 @@
+{
+  "arch": "miniunet",
+  "in": 3,
+  "out": 3,
+  "crop": 128,
+  "safetensors": "miniunet.safetensors",
+  "final_loss": 0.006300995592027903
+}
